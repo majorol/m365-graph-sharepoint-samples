@@ -1,7 +1,4 @@
 # m365-graph-sharepoint-samples
-PowerShell and SPFx samples for Microsoft 365 development: Microsoft Graph (delegated and app-only), SharePoint, and Microsoft Teams app packaging
-
-# m365-graph-sharepoint-samples
 
 PowerShell and SharePoint Framework (SPFx) samples for developing against a Microsoft 365 tenant: Microsoft Graph, SharePoint, and Microsoft Teams.
 
